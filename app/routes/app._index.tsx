@@ -101,12 +101,12 @@ export default function Index() {
   const generateProduct = () => fetcher.submit({}, { method: "POST" });
 
   return (
-    <s-page heading="Shopify app template">
+    <s-page heading="Página inicio de mi app / plugin">
       <s-button slot="primary-action" onClick={generateProduct}>
         Generate a product
       </s-button>
 
-      <s-section heading="Congrats on creating a new Shopify app 🎉">
+      <s-section heading="Felicitaciones por crear una nueva app de Shopify 🎉">
         <s-paragraph>
           This embedded app template uses{" "}
           <s-link
